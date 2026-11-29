@@ -15,6 +15,7 @@
     "primary": "#2676D8",
     "primary-hover": "#196FD6",
     "primary-pressed": "#286BC2",
+    "primary-text": "#679FE4",
     "focus": "#71AFFF",
     "success": "#2BC66D",
     "warning": "#F3B84A",
