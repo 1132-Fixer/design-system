@@ -60,7 +60,8 @@ palette table.
 | `surface-hover` / `surface-pressed` | `#243550` / `#293D5B` | Hover and pressed fills |
 | `border` / `border-strong` | `#2B3D57` / `#3B5578` | Dividers, control outlines / emphasis |
 | `text-primary` / `text-secondary` / `text-muted` | `#F5F7FB` / `#A8B5C7` / `#7F8DA1` | Body, secondary, quiet text |
-| `primary` / `primary-hover` / `primary-pressed` | `#337FDB` / `#3B8AE8` / `#286BC2` | Fix now and links |
+| `primary` / `primary-hover` / `primary-pressed` | `#2676D8` / `#196FD6` / `#286BC2` | Fills under white text only: the Fix now and other primary buttons, the selected rating, the on state of a switch. White on each is at least 4.5:1 (4.50 / 4.90 / 5.29). Do not use them as a text, icon or indicator colour on the dark surfaces |
+| `primary-text` | `#679FE4` | Accent text, links, icons and non-text indicators (progress, spinner, active dot, focus outline) on the dark surfaces. At least 4.5:1 on `background`, `surface`, `surface-2` and `surface-hover` (6.55 / 5.81 / 5.26 / 4.50) |
 | `focus` | `#71AFFF` | Focus ring colour (2px ring on a 2px `background` gap) |
 | `success` / `warning` / `error` | `#2BC66D` / `#F3B84A` / `#F05D67` | Status only |
 | `overlay` | `rgba(15,23,36,0.72)` | Scrim (same as `overlay`) |
